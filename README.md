@@ -20,7 +20,7 @@
 
 ## 3. 기술 스택
 
-![Python](https://img.shields.io/badge/Python-34465A?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-34465A?style=flat-square) ![Transformers](https://img.shields.io/badge/Transformers-34465A?style=flat-square)
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" height="28" alt=""> **Python** <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PyTorch-Dark.svg" height="28" alt=""> **PyTorch** <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="28" alt=""> **Transformers**
 
 ## 4. WBS
 
@@ -47,7 +47,7 @@ flowchart LR
 
 ## 7. 주요 프로시저
 
-![시스템 구성](https://raw.githubusercontent.com/jinsan02/2026-ai-sw-digital-competition-ai-track/175a0fe964630cac40ad9f401d2526dac97ed3d0/docs/img/inference_architecture.svg)
+![시스템 구성](docs/img/inference_architecture.svg)
 
 [Wiki · 기능 하나의 데이터 흐름](https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track/wiki/Portfolio-Guide#데이터-흐름)
 
@@ -55,7 +55,7 @@ flowchart LR
 
 예선 8위로 본선 진출, 최종 9위/269팀·AI부문 후원기업상. 팀원의 INT8 초안을 보조 모델용 INT4 저장 코덱으로 확장했습니다.
 
-![팀 실험에서 비교한 개선 요인입니다. 개인별 구현 범위는 기여 문서에서 확인할 수 있습니다.](https://raw.githubusercontent.com/jinsan02/2026-ai-sw-digital-competition-ai-track/175a0fe964630cac40ad9f401d2526dac97ed3d0/docs/img/lever_contrib.svg)
+![팀 실험에서 비교한 개선 요인입니다. 개인별 구현 범위는 기여 문서에서 확인할 수 있습니다.](docs/img/lever_contrib.svg)
 
 팀 실험에서 비교한 개선 요인입니다. 개인별 구현 범위는 기여 문서에서 확인할 수 있습니다.
 
